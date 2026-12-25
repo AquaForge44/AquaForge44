@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm AquaForge44
 
-<!--
-**AquaForge44/AquaForge44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer. Code. Coffee. Repeat.
 
-Here are some ideas to get you started:
+> Hi — Frontend developer | JavaScript | learning English | bug bounties 🪐 🌊
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- `TypeScript & React`
+- `Bash`
+- `R`
+- `SQL`
+- `Elixir`
+- `Go`
+- `TypeScript & Node.js`
+
+### Spoken languages
+
+- Swedish & Hungarian speaker
+
+_Cheers!_
